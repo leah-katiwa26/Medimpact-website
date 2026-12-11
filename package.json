@@ -1,11 +1,11 @@
 {
   "name": "medimpact-global",
   "version": "1.0.0",
-  "description": "MedImpact Global \u2013 public website, REST API and web admin (Node.js, Express, MongoDB)",
-  "main": "backend/server.js",
+  "description": "MedImpact Global – public website, REST API and web admin (Node.js, Express, MongoDB)",
+  "main": "server.js",
   "scripts": {
-    "start": "node backend/server.js",
-    "dev": "node --watch backend/server.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
     "seed": "node database/seed/seed.js",
     "seed:reset": "node database/seed/seed.js --reset"
   },
